@@ -23,7 +23,7 @@ A modern, production-ready React starter template built with the TanStack ecosys
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/tanstack-starter.git
+git clone https://github.com/KhalidRootDevs/react-tanstack-template.git
 cd tanstack-starter
 
 # Install dependencies
